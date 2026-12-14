@@ -1,17 +1,17 @@
 # NEALMTROY
 
-I build web applications, operations dashboards, and self-hosted tools. My work spans user interfaces, backend APIs, and deployment.
+**Full-stack developer focused on digital commerce, operations, and workflow automation.**
 
-## Selected projects
+I build web applications and software that supports day-to-day operations. My work covers both sides of a product, from checkout and order tracking for customers to dashboards and tools for the people running the service.
 
-### [TeleBos](https://github.com/nealmtroy/TeleBos)
+## What I work on
 
-A web dashboard for managing multiple Telegram accounts in one workspace, with real-time conversations and account controls.
+- **Product interfaces** that make it clear what users need to do and what happens after they take an action.
+- **Backend systems** that connect payments, orders, and third-party services, with attention to retries and partial failures.
+- **Internal tools and automation** that cut down on repetitive work and make it easier to see what needs attention.
 
-**Stack** · Next.js, TypeScript, FastAPI, PostgreSQL, Redis
+## How I work
 
-### [TempMail](https://github.com/nealmtroy/TempMail)
+I follow a workflow end to end, from what appears on screen to what the backend records. When something breaks in production, I trace the request, check the logs and stored state, and verify the fix through the same path users take.
 
-A self-hosted temporary email service that runs on a single server. It includes a built-in SMTP receiver, a web inbox, and automatic message expiry.
-
-**Stack** · TypeScript, Node.js, SQLite, Docker
+I mainly work with TypeScript and Python, using Next.js for web interfaces, FastAPI for backend services, and PostgreSQL for application data. I also handle deployment and monitoring on Linux servers.
